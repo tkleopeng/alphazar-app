@@ -1,11 +1,11 @@
 {
-  "as_of_sast": "Friday 27 November 2026, 17:01 SAST",
-  "sens_count": 418,
+  "as_of_sast": "Monday 30 November 2026, 17:06 SAST",
+  "sens_count": 433,
   "sens_checks": {
-    "confirmed by two sources": 387,
-    "single source": 31
+    "confirmed by two sources": 399,
+    "single source": 34
   },
-  "news_count": 96,
+  "news_count": 119,
   "spine_top40": 96,
   "spine_as_of": "17:00 SAST",
   "logo_count": 91,
@@ -19,5 +19,5 @@
     "gold",
     "brent"
   ],
-  "bytes": 1706455
+  "bytes": 1843910
 }
