@@ -1,11 +1,11 @@
 {
-  "as_of_sast": "Friday 11 December 2026, 17:06 SAST",
+  "as_of_sast": "Monday 14 December 2026, 17:06 SAST",
   "sens_count": 331,
   "sens_checks": {
     "single source": 12,
     "confirmed by two sources": 319
   },
-  "news_count": 99,
+  "news_count": 105,
   "spine_top40": 96,
   "spine_as_of": "17:00 SAST",
   "logo_count": 91,
@@ -19,5 +19,5 @@
     "gold",
     "brent"
   ],
-  "bytes": 1721720
+  "bytes": 1723345
 }
