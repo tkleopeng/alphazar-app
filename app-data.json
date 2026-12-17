@@ -1,12 +1,12 @@
 {
-  "as_of_sast": "Tuesday 15 December 2026, 17:00 SAST",
-  "sens_count": 331,
+  "as_of_sast": "Thursday 17 December 2026, 17:00 SAST",
+  "sens_count": 310,
   "sens_checks": {
-    "single source": 12,
-    "confirmed by two sources": 319
+    "confirmed by two sources": 296,
+    "single source": 14
   },
-  "news_count": 95,
-  "spine_top40": 95,
+  "news_count": 87,
+  "spine_top40": 93,
   "spine_as_of": "17:00 SAST",
   "logo_count": 91,
   "spark_keys": [
@@ -19,5 +19,7 @@
     "gold",
     "brent"
   ],
-  "bytes": 1707784
+  "research_as_of": "2026-12-17",
+  "research_stocks": 63,
+  "bytes": 1991508
 }
