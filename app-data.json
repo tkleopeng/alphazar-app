@@ -1,11 +1,11 @@
 {
-  "as_of_sast": "Tuesday 29 December 2026, 17:05 SAST",
+  "as_of_sast": "Wednesday 30 December 2026, 17:00 SAST",
   "sens_count": 308,
   "sens_checks": {
     "confirmed by two sources": 295,
     "single source": 13
   },
-  "news_count": 45,
+  "news_count": 42,
   "spine_top40": 96,
   "spine_as_of": "17:00 SAST",
   "logo_count": 91,
@@ -21,5 +21,5 @@
   ],
   "research_as_of": "2026-12-18",
   "research_stocks": 63,
-  "bytes": 1986943
+  "bytes": 1984189
 }
